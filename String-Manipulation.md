@@ -1,6 +1,7 @@
 Common Commands
 * print()
 * input()
+* len()
 
 What can you do?
 * Go to next/new line: \n 
@@ -8,4 +9,4 @@ What can you do?
 * Concatenate: + 
   > ex: print("Hello " + "World!") or ("Hello" + " " + "World")
 * Include quotations: '""'
-  > ex: print('e.g. print("Hello " + "World")')
+  > ex: print('String Concatenation is done with the "+" sign.')
